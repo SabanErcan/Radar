@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Radar Avions par Pays</title>
+  <!-- Webpack injecte automatiquement les CSS et JS -->
+</head>
+<body>
+
+  <!-- En-tête -->
+  <header id="topbar">
+    <h1> Radar Avions par Pays</h1>
+  </header>
+
+  <!-- Recherche -->
+  <section id="search">
+    <form id="search-form">
+      <input 
+        id="country-input" 
+        type="text" 
+        placeholder="Ex. France, Turkey, United States" 
+        required 
+      />
+      <button id="search-btn" type="submit">Rechercher</button>
+    </form>
+    <p id="results-info">Résultats : <span id="result-count">0</span></p>
+  </section>
+
+  <!-- Mise en page en 3 colonnes -->
+  <main id="layout">
+    
+    <!-- Liste des avions -->
+    <section id="left">
+      <h2> Avions</h2>
+      <ul id="aircraft-list">
+        <!-- Rempli dynamiquement par JavaScript -->
+      </ul>
+    </section>
+
+    <!-- Carte OpenStreetMap -->
+    <section id="center">
+      <h2> Carte</h2>
+      <div id="map"></div>
+    </section>
+
+    <!-- Détails de l'avion -->
+    <section id="right">
+      <h2>Détails</h2>
+      <div id="aircraft-details">
+        Sélectionne un avion pour voir les détails.
+      </div>
+    </section>
+    
+  </main>
+
+  <!-- Pied de page -->
+ <footer id="footer">
+  <p>
+    Données avions © <a href="https://opensky-network.org" target="_blank">OpenSky Network</a> | 
+    Infos pays © <a href="https://restcountries.com" target="_blank">REST Countries</a> | 
+    Carte © <a href="https://www.openstreetmap.org/copyright" target="_blank">OpenStreetMap contributors</a>
+  </p>
+  </footer>
+
+</body>
+</html>
