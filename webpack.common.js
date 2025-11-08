@@ -51,7 +51,7 @@ module.exports = {
   },
   plugins: [
     new HtmlWebpackPlugin({
-      title: 'projet_saban',
+      title: 'Radar Avions par Pays',
       favicon: path.resolve(__dirname, './src/images/favicon.ico'),
       template: './src/index.html',
     }),
